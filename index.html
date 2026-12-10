@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio of Quazi Saad, a CSE student at AIUB and aspiring web developer building responsive websites with HTML, CSS and JavaScript, and learning React, Next.js and MySQL. Open to web development internships.">
+  <meta name="theme-color" content="#101827">
+  <meta name="author" content="Quazi Saad">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Quazi Saad | Portfolio &amp; Web Developer">
+  <meta property="og:description" content="Portfolio of Quazi Saad, a CSE student at AIUB and aspiring web developer building responsive websites with HTML, CSS and JavaScript, and learning React, Next.js and MySQL. Open to web development internships.">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Quazi Saad | Portfolio &amp; Web Developer">
+  <meta name="twitter:description" content="Portfolio of Quazi Saad, a CSE student at AIUB and aspiring web developer building responsive websites with HTML, CSS and JavaScript, and learning React, Next.js and MySQL. Open to web development internships.">
+  <title>Quazi Saad | Portfolio &amp; Web Developer</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap"
+    rel="stylesheet">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%236f4cff'/%3E%3Cstop offset='1' stop-color='%232f7bff'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='18' fill='url(%23g)'/%3E%3Ctext x='32' y='43' font-family='Arial,sans-serif' font-size='30' font-weight='800' text-anchor='middle' fill='white'%3EQS%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/devicon@2.17.0/devicon.min.css">
+  <link rel="stylesheet" href="./css/style.css">
+
+  <script>
+    try {
+      const savedTheme = localStorage.getItem("portfolio-theme");
+      if (savedTheme === "light" || savedTheme === "dark") {
+        document.documentElement.dataset.theme = savedTheme;
+      }
+    } catch (error) {
+      // The site still works if browser storage is unavailable.
+    }
+  </script>
+  <script src="js/script.js" defer></script>
+</head>
+
+<body>
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <header class="site-header" id="top">
+    <nav class="navbar container" aria-label="Main navigation">
+      <a class="logo" href="index.html" aria-label="SAAD. — reload homepage">SAAD<span>.</span></a>
+
+      <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open navigation menu" aria-expanded="false"
+        aria-controls="navMenu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <ul class="nav-menu" id="navMenu">
+        <li><a class="nav-link active" href="#home">Home</a></li>
+        <li><a class="nav-link" href="#about">About</a></li>
+        <li><a class="nav-link" href="#skills">Skills</a></li>
+        <li><a class="nav-link" href="#projects">Projects</a></li>
+        <li><a class="nav-link" href="#education">Education</a></li>
+        <li><a class="nav-link" href="#experience">Experience</a></li>
+        <li><a class="nav-link" href="#contact">Contact</a></li>
+        <li class="mobile-cv">
+          <a class="button button-primary button-full" href="cv/Quazi_Saad_CV.pdf" download>Download CV</a>
+        </li>
+      </ul>
+
+      <div class="nav-actions">
+        <button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch to light mode"
+          title="Toggle color theme">
+          <span id="themeIcon" aria-hidden="true">☀</span>
+        </button>
+        <a class="button button-primary desktop-cv" href="cv/Quazi_Saad_CV.pdf" download>Download CV</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <p class="eyebrow"><span class="status-dot"></span> Open to Web Development Internship Opportunities</p>
+          <p class="hero-greeting">Hello, I'm</p>
+          <h1>Quazi <span>Saad.</span></h1>
+          <h2 class="hero-role">CSE Student <span>&amp;</span> <span class="typed-text" id="typedText">Web
+              Developer</span><span class="typing-cursor">|</span></h2>
+          <p class="hero-description">
+            CSE student at AIUB building responsive websites with HTML, CSS and JavaScript, and currently learning
+            React, Next.js and MySQL to grow into a full-stack developer.
+          </p>
+          <div class="hero-buttons">
+            <a class="button button-primary" href="#projects">Explore My Work <span aria-hidden="true">↗</span></a>
+            <a class="button button-outline" href="#contact">Get In Touch</a>
+          </div>
+          <div class="social-links" aria-label="Social links">
+            <a class="social-link" href="https://github.com/quazi-saad" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path fill="currentColor"
+                  d="M12 .9a11.1 11.1 0 0 0-3.51 21.63c.56.1.76-.24.76-.54v-2.08c-3.1.68-3.76-1.32-3.76-1.32-.5-1.28-1.24-1.62-1.24-1.62-1.01-.69.08-.68.08-.68 1.12.08 1.71 1.15 1.71 1.15.99 1.7 2.6 1.21 3.23.92.1-.72.39-1.21.71-1.49-2.47-.28-5.07-1.24-5.07-5.5 0-1.22.44-2.21 1.15-2.99-.12-.28-.5-1.42.11-2.96 0 0 .94-.3 3.05 1.14a10.6 10.6 0 0 1 5.55 0c2.11-1.44 3.05-1.14 3.05-1.14.61 1.54.23 2.68.11 2.96.72.78 1.15 1.77 1.15 2.99 0 4.27-2.6 5.21-5.08 5.49.4.35.76 1.02.76 2.06v3.07c0 .3.2.65.77.54A11.1 11.1 0 0 0 12 .9Z" />
+              </svg>
+              GitHub <span>↗</span>
+            </a>
+            <a class="social-link" href="https://linkedin.com/in/quazi-saad" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path fill="currentColor"
+                  d="M20.45 2H3.55C2.69 2 2 2.68 2 3.52v16.96c0 .84.69 1.52 1.55 1.52h16.9c.86 0 1.55-.68 1.55-1.52V3.52c0-.84-.69-1.52-1.55-1.52ZM7.93 18.9H4.98V9.4h2.95v9.5ZM6.45 8.1a1.71 1.71 0 1 1 0-3.42 1.71 1.71 0 0 1 0 3.42Zm12.47 10.8h-2.94v-4.62c0-1.1-.02-2.52-1.54-2.52-1.54 0-1.78 1.2-1.78 2.44v4.7H9.72V9.4h2.82v1.3h.04c.39-.74 1.35-1.52 2.78-1.52 2.98 0 3.56 1.96 3.56 4.5v5.22Z" />
+              </svg>
+              LinkedIn <span>↗</span>
+            </a>
+            <button class="text-button copy-email social-link" type="button" data-copy-email="saad.quazi03@gmail.com">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path fill="currentColor"
+                  d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1Zm9 7.1L19.2 7H4.8l7.2 5.1Zm0 2.1L4 8.4V17h16V8.4l-8 5.8Z" />
+              </svg>
+              Copy Email <span>⧉</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal">
+          <div class="photo-frame">
+            <img class="profile-photo" src="images/my.jpg" alt="Portrait of Quazi Saad" width="1080" height="1091" fetchpriority="high">
+          </div>
+          <div class="floating-card card-top"><span class="mini-icon">⌘</span><span>Always learning</span></div>
+          <div class="floating-card card-bottom"><span class="mini-icon">✦</span><span>Building for the web</span></div>
+          <div class="orbit orbit-one"></div>
+          <div class="orbit orbit-two"></div>
+        </div>
+      </div>
+      <a class="scroll-hint" href="#about"><span></span> Scroll to explore</a>
+    </section>
+
+    <section class="section section-muted" id="about">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="eyebrow">A little introduction</p>
+          <h2>About <span>Me</span></h2>
+          <p>Curious by nature. Focused on building useful things for the web.</p>
+        </div>
+        <div class="about-grid">
+          <div class="about-copy reveal">
+            <p>I'm a Computer Science and Engineering student at AIUB who enjoys turning ideas into
+              clean, responsive and easy-to-use websites. I like combining creativity with problem-solving, and I care
+              about how a page looks as much as how it works.</p>
+            <p>My foundation is <strong>HTML, CSS and JavaScript</strong>, and I've also worked with
+              <strong>Java, C++ and PHP</strong> in coursework and projects, including a Java desktop travel agency
+              system and a team-built hospital management website that I'm finishing this month. I'm now learning
+              <strong>React.js, Next.js, Tailwind CSS and MySQL</strong> to move from static pages towards complete web
+              applications.</p>
+            <p>I'm looking for a <strong>web development internship</strong> where I can contribute, learn from
+              experienced developers and grow into a <strong>Full-Stack Web Developer</strong>. Outside coding, I
+              volunteer and help organise student events with ACES-AIUB, which has strengthened my teamwork and
+              communication.</p>
+          </div>
+          <div class="interest-panel reveal">
+            <h3>Areas of Interest</h3>
+            <div class="interest-list">
+              <span>Web Development</span>
+              <span>Learning New Technologies</span>
+              <span>Problem Solving</span>
+              <span>Artificial Intelligence</span>
+            </div>
+            <div class="quick-facts">
+              <div><strong>Dhaka</strong><small>Bangladesh</small></div>
+              <div><strong>4</strong><small>Featured projects</small></div>
+              <div><strong>Open</strong><small>to internships</small></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="eyebrow">What I work with</p>
+          <h2>Technical <span>Skills</span></h2>
+          <p>Technologies I use in my coursework and projects, and the ones I am currently learning.</p>
+        </div>
+        <div class="skills-grid">
+          <article class="skill-card reveal">
+            <div class="skill-icon">01</div>
+            <h3>Frontend Development</h3>
+            <div class="tag-list"><span class="skill-tag"><i class="devicon-html5-plain colored" aria-hidden="true"></i>HTML5</span><span class="skill-tag"><i class="devicon-css3-plain colored" aria-hidden="true"></i>CSS3</span><span class="skill-tag"><i class="devicon-javascript-plain colored" aria-hidden="true"></i>JavaScript</span><span class="skill-tag is-learning"><i class="devicon-react-original colored" aria-hidden="true"></i>React.js <em class="learning-badge">Learning</em></span><span class="skill-tag is-learning"><i class="devicon-tailwindcss-original colored" aria-hidden="true"></i>Tailwind CSS <em class="learning-badge">Learning</em></span></div>
+          </article>
+          <article class="skill-card reveal">
+            <div class="skill-icon">02</div>
+            <h3>Backend Development</h3>
+            <div class="tag-list"><span class="skill-tag"><i class="devicon-php-plain colored" aria-hidden="true"></i>PHP</span><span class="skill-tag is-learning"><i class="devicon-nodejs-plain colored" aria-hidden="true"></i>Node.js <em class="learning-badge">Learning</em></span></div>
+          </article>
+          <article class="skill-card reveal">
+            <div class="skill-icon">03</div>
+            <h3>Database</h3>
+            <div class="tag-list"><span class="skill-tag"><i class="devicon-azuresqldatabase-plain colored" aria-hidden="true"></i>SQL</span><span class="skill-tag is-learning"><i class="devicon-mysql-plain colored" aria-hidden="true"></i>MySQL <em class="learning-badge">Learning</em></span></div>
+          </article>
+          <article class="skill-card reveal">
+            <div class="skill-icon">04</div>
+            <h3>Programming</h3>
+            <div class="tag-list"><span class="skill-tag"><i class="devicon-cplusplus-plain colored" aria-hidden="true"></i>C++</span><span class="skill-tag"><i class="devicon-java-plain colored" aria-hidden="true"></i>Java</span><span class="skill-tag"><i class="devicon-opengl-plain" aria-hidden="true"></i>OpenGL</span></div>
+          </article>
+          <article class="skill-card reveal">
+            <div class="skill-icon">05</div>
+            <h3>Core Concepts</h3>
+            <div class="tag-list"><span>Data Structures(Basics)</span><span>Algorithms(Basics)</span><span>Networking (Basics)</span><span>Machine Learning</span></div>
+          </article>
+          <article class="skill-card reveal">
+            <div class="skill-icon">06</div>
+            <h3>Tools &amp; Platforms</h3>
+            <div class="tag-list"><span class="skill-tag"><i class="devicon-github-original" aria-hidden="true"></i>GitHub</span></div>
+          </article>
+        </div>
+        <p class="section-note"><em class="learning-badge">Learning</em> marks the technologies I am currently studying and practising.</p>
+      </div>
+    </section>
+
+    <section class="section section-muted" id="projects">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Selected work</p>
+          <h2>Featured <span>Projects</span></h2>
+          <p>A selection of academic and personal projects, with more on my GitHub.</p>
+        </div>
+        <div class="projects-grid">
+          <article class="project-card reveal">
+            <div class="project-visual project-hospital"><span class="project-number">01 / WEB</span>
+              <div class="visual-window"><span></span><span></span><span></span>
+                <div class="visual-cross">+</div>
+                <div class="visual-lines"></div>
+              </div>
+            </div>
+            <div class="project-content">
+              <p class="project-type">Team project · 4 members <span class="status-pill">In progress</span></p>
+              <h3>Hospital Management System</h3>
+              <p>A hospital management website with Admin, Doctor, Receptionist and Patient dashboards. I'm building the
+                Patient and Registration modules, including doctor finder, live queue tracker, health record and
+                appointment booking. The project is being finalised and will be completed this month.</p>
+              <div class="tag-list"><span>HTML</span><span>CSS</span><span>JavaScript</span></div><a
+                class="project-link" href="https://github.com/mdatifur/fall-26-27-hospital-management-system"
+                target="_blank" rel="noopener noreferrer">View Source Code <span>↗</span></a>
+            </div>
+          </article>
+          <article class="project-card reveal">
+            <div class="project-visual project-travel"><span class="project-number">02 / JAVA</span>
+              <div class="travel-mark"><svg class="travel-plane" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M21 16v-2l-8-5V3.5a1.5 1.5 0 0 0-3 0V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5l8 2.5z"/></svg></div>
+            </div>
+            <div class="project-content">
+              <p class="project-type">Java desktop application</p>
+              <h3>Travel Agency System</h3>
+              <p>A Java Swing application for a travel agency with user registration and login, an admin panel, domestic
+                and international tour packages, custom package selection, payment, feedback, and light and dark
+                themes.</p>
+              <div class="tag-list"><span>Java</span><span>Swing</span><span>File Handling</span></div><a
+                class="project-link" href="https://github.com/quazi-saad/Travel-Agency-Using-Java"
+                target="_blank" rel="noopener noreferrer">View Source Code <span>↗</span></a>
+            </div>
+          </article>
+          <article class="project-card reveal">
+            <div class="project-visual project-portfolio"><span class="project-number">03 / WEB</span>
+              <div class="portfolio-mock"><b>SAAD.</b><i></i><i></i><i></i>
+                <div></div>
+              </div>
+            </div>
+            <div class="project-content">
+              <p class="project-type">Personal project</p>
+              <h3>Personal Portfolio Website</h3>
+              <p>A clean, mobile-friendly portfolio website designed to showcase my projects, technical skills and
+                contact information.</p>
+              <div class="tag-list"><span>HTML</span><span>CSS</span><span>JavaScript</span></div><a
+                class="project-link" href="https://github.com/quazi-saad/fall-26-27-wbt/tree/main/portfolio"
+                target="_blank" rel="noopener noreferrer">View Source Code <span>↗</span></a>
+            </div>
+          </article>
+          <article class="project-card reveal">
+            <div class="project-visual project-metro"><span class="project-number">04 / GRAPHICS</span>
+              <div class="metro-scene">
+                <div class="metro-track"></div>
+                <div class="metro-train"></div>
+                <div class="metro-light"></div>
+              </div>
+            </div>
+            <div class="project-content">
+              <p class="project-type">Academic project</p>
+              <h3>Metro Rail Simulation</h3>
+              <p>A 2D graphics simulation featuring animated trains, cars, traffic lights and buildings, with
+                interactive keyboard controls.</p>
+              <div class="tag-list"><span>C++</span><span>OpenGL</span><span>GLUT</span></div><a class="project-link"
+                href="https://github.com/quazi-saad/Computer-Graphics-Project" target="_blank" rel="noopener noreferrer">View Source Code <span>↗</span></a>
+            </div>
+          </article>
+        </div>
+        <div class="projects-more reveal">
+          <p>There's more on my GitHub, including coursework, experiments and new projects as I build them.</p>
+          <a class="button button-outline" href="https://github.com/quazi-saad?tab=repositories" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" aria-hidden="true" width="18" height="18"><path fill="currentColor" d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.18-3.09-.12-.29-.51-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.62 1.59.23 2.76.11 3.05.74.81 1.18 1.83 1.18 3.09 0 4.42-2.69 5.39-5.25 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5Z"/></svg>
+            View More Projects on GitHub <span>↗</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="education">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="eyebrow">My academic background</p>
+          <h2>Education <span>&amp; Learning</span></h2>
+          <p>The academic path that supports my development journey.</p>
+        </div>
+        <div class="timeline">
+          <article class="timeline-item reveal"><span class="timeline-dot"></span>
+            <div class="timeline-card">
+              <div class="timeline-meta"><span>2022 – 2026</span><span class="timeline-label">Undergraduate</span></div>
+              <h3>BSc in Computer Science and Engineering</h3>
+              <p class="timeline-place">American International University-Bangladesh (AIUB)</p>
+            </div>
+          </article>
+          <article class="timeline-item reveal"><span class="timeline-dot"></span>
+            <div class="timeline-card">
+              <div class="timeline-meta"><span>2022</span><span class="timeline-label">Higher Secondary</span></div>
+              <h3>Higher Secondary Certificate (HSC)</h3>
+              <p class="timeline-place">Madaripur Government College</p>
+            </div>
+          </article>
+          <article class="timeline-item reveal"><span class="timeline-dot"></span>
+            <div class="timeline-card">
+              <div class="timeline-meta"><span>2020</span><span class="timeline-label">Secondary</span></div>
+              <h3>Secondary School Certificate (SSC)</h3>
+              <p class="timeline-place">Palong Tulasar Gurudas Government High School</p>
+            </div>
+          </article>
+        </div>
+        <div class="learning-banner reveal">
+          <div>
+            <p class="eyebrow">Currently learning</p>
+            <h3>Full-Stack Development</h3>
+            <p>Building on HTML, CSS and JavaScript with React.js, Next.js, Tailwind CSS, Node.js and MySQL.</p>
+          </div><span class="learning-icon">↗</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-muted" id="experience">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Beyond the classroom</p>
+          <h2>Experience <span>&amp; Activities</span></h2>
+          <p>Learning collaboration, coordination and leadership through student activities.</p>
+        </div>
+        <div class="experience-layout">
+          <article class="experience-card reveal">
+            <div class="experience-top">
+              <div class="organization-mark">ACES</div>
+              <div>
+                <h3>AIUB Community of Engineering Students (ACES)</h3>
+                <p>American International University-Bangladesh</p>
+              </div>
+            </div>
+            <div class="role-row"><span class="role-pill">Volunteer</span><span class="role-pill role-current">Event
+                Organizer · Since February 2026</span></div>
+            <p class="experience-date">2025 – Present</p>
+            <p class="experience-description">Volunteering with ACES since 2025 and an Event Organizer since February 2026. I help plan and run workshops, seminars and tech events for students, including Capstone Summit and JLPT, working with the executive team on event planning and logistics.</p>
+          </article>
+          <div class="soft-skills-card reveal">
+            <p class="eyebrow">How I work</p>
+            <h3>Soft Skills</h3>
+            <div class="tag-list"><span>Teamwork</span><span>Time
+                Management</span><span>Leadership</span><span>Effective Communication</span><span>Critical
+                Thinking</span><span>Adaptability</span></div>
+            <div class="language-block">
+              <h4>Languages</h4>
+              <p>Bangla <span>Native</span></p>
+              <p>English <span>Fluent</span></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Let's connect</p>
+          <h2>Get In <span>Touch</span></h2>
+          <p>Have an internship opportunity, project idea or question? Feel free to reach out.</p>
+        </div>
+        <div class="contact-grid">
+          <div class="contact-info reveal">
+            <h3>Contact Information</h3>
+            <p class="contact-intro">I'm interested in learning, collaborating and exploring opportunities in web
+              development.</p>
+            <a class="contact-method" href="mailto:saad.quazi03@gmail.com"><span class="contact-symbol"><svg
+                  viewBox="0 0 24 24" aria-hidden="true">
+                  <path fill="currentColor"
+                    d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1Zm9 7.1L19.2 7H4.8l7.2 5.1Zm0 2.1L4 8.4V17h16V8.4l-8 5.8Z" />
+                </svg></span><span><small>Email</small><strong>saad.quazi03@gmail.com</strong></span></a>
+            <a class="contact-method" href="tel:+8801752611266"><span
+                class="contact-symbol">☎</span><span><small>Phone</small><strong>+880 1752 611266</strong></span></a>
+            <div class="contact-method"><span class="contact-symbol">⌖</span><span><small>Location</small><strong>Dhaka,
+                  Bangladesh</strong></span></div>
+            <div class="contact-socials">
+              <a href="https://github.com/quazi-saad" target="_blank" rel="noopener noreferrer"
+                aria-label="Visit GitHub profile"><svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path fill="currentColor"
+                    d="M12 .9a11.1 11.1 0 0 0-3.51 21.63c.56.1.76-.24.76-.54v-2.08c-3.1.68-3.76-1.32-3.76-1.32-.5-1.28-1.24-1.62-1.24-1.62-1.01-.69.08-.68.08-.68 1.12.08 1.71 1.15 1.71 1.15.99 1.7 2.6 1.21 3.23.92.1-.72.39-1.21.71-1.49-2.47-.28-5.07-1.24-5.07-5.5 0-1.22.44-2.21 1.15-2.99-.12-.28-.5-1.42.11-2.96 0 0 .94-.3 3.05 1.14a10.6 10.6 0 0 1 5.55 0c2.11-1.44 3.05-1.14 3.05-1.14.61 1.54.23 2.68.11 2.96.72.78 1.15 1.77 1.15 2.99 0 4.27-2.6 5.21-5.08 5.49.4.35.76 1.02.76 2.06v3.07c0 .3.2.65.77.54A11.1 11.1 0 0 0 12 .9Z" />
+                </svg> GitHub ↗</a>
+              <a href="https://linkedin.com/in/quazi-saad" target="_blank" rel="noopener noreferrer"
+                aria-label="Visit LinkedIn profile"><svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path fill="currentColor"
+                    d="M20.45 2H3.55C2.69 2 2 2.68 2 3.52v16.96c0 .84.69 1.52 1.55 1.52h16.9c.86 0 1.55-.68 1.55-1.52V3.52c0-.84-.69-1.52-1.55-1.52ZM7.93 18.9H4.98V9.4h2.95v9.5ZM6.45 8.1a1.71 1.71 0 1 1 0-3.42 1.71 1.71 0 0 1 0 3.42Zm12.47 10.8h-2.94v-4.62c0-1.1-.02-2.52-1.54-2.52-1.54 0-1.78 1.2-1.78 2.44v4.7H9.72V9.4h2.82v1.3h.04c.39-.74 1.35-1.52 2.78-1.52 2.98 0 3.56 1.96 3.56 4.5v5.22Z" />
+                </svg> LinkedIn ↗</a>
+            </div>
+          </div>
+          <form class="contact-form reveal" id="contactForm" novalidate>
+            <div class="hp-field" aria-hidden="true">
+              <label for="contactHoney">Leave this field empty</label>
+              <input id="contactHoney" name="_honey" type="text" tabindex="-1" autocomplete="off">
+            </div>
+            <p class="form-required-note"><span class="req" aria-hidden="true">*</span> Required fields</p>
+            <div class="form-row">
+              <label for="contactName">Your name <span class="req" aria-hidden="true">*</span></label>
+              <input id="contactName" name="name" type="text" placeholder="Enter your name" autocomplete="name"
+                required aria-required="true">
+              <small class="field-error" id="nameError"></small>
+            </div>
+            <div class="form-row">
+              <label for="contactEmail">Your email <span class="req" aria-hidden="true">*</span></label>
+              <input id="contactEmail" name="email" type="email" placeholder="name@example.com" autocomplete="email"
+                required aria-required="true">
+              <small class="field-error" id="emailError"></small>
+            </div>
+            <div class="form-row">
+              <label for="contactCompany">Company name <span class="opt">(optional)</span></label>
+              <input id="contactCompany" name="company" type="text" placeholder="Your company or organization"
+                autocomplete="organization">
+              <small class="field-error" id="companyError"></small>
+            </div>
+            <div class="form-row">
+              <label for="contactSubject">Subject <span class="req" aria-hidden="true">*</span></label>
+              <input id="contactSubject" name="subject" type="text" placeholder="What would you like to discuss?"
+                required aria-required="true">
+              <small class="field-error" id="subjectError"></small>
+            </div>
+            <div class="form-row">
+              <label for="contactMessage">Message <span class="req" aria-hidden="true">*</span></label>
+              <textarea id="contactMessage" name="message" rows="5" placeholder="Write your message..." required
+                aria-required="true"></textarea>
+              <small class="field-error" id="messageError"></small>
+            </div>
+            <button class="button button-primary button-full" type="submit">Send Mail <span>↗</span></button>
+            <p class="form-note" id="formStatus" aria-live="polite">Click <strong>Send Mail</strong> and your message is
+              delivered straight to my inbox &mdash; no email app needed.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a class="logo" href="index.html">SAAD<span>.</span></a>
+      <p>Designed &amp; built by Quazi Saad.</p>
+      <a href="#home" class="footer-top">Back to top ↑</a>
+      <small>© <span id="currentYear"></span> Quazi Saad. All rights reserved.</small>
+    </div>
+  </footer>
+
+  <button class="back-to-top" id="backToTop" type="button" aria-label="Back to top">↑</button>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+
+</html>
